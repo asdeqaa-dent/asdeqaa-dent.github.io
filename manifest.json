@@ -1,14 +1,14 @@
 {
- "v": 21,
- "sha256": "f1475366526afbd61d7f9fc6cfbc46734a7f730e2931d91bb10de8cf1c0d6075",
+ "v": 22,
+ "sha256": "c537e24860648d93c316703edf565c14da38ca6ef27a46b9b6c4fded6686681f",
  "parts": [
   {
-   "u": "https://asdeqaa-dent.github.io/page-21.json"
+   "u": "https://asdeqaa-dent.github.io/page-22.json"
   }
  ],
  "apk": {
-  "url": "https://asdeqaa-dent.github.io/asdeqaa-dent-owner-3.2.apk",
-  "code": 3
+  "url": "https://asdeqaa-dent.github.io/asdeqaa-dent-owner-3.3.apk",
+  "code": 4
  },
  "at": "2026-12-27"
 }

@@ -3941,6 +3941,7 @@ var Searcher = (function () {
     fpPrev = fpLevels();
   }
   window.fpBack = function () { return fpArrow(); };
+  window.fpCanBack = function () { return fpLevels().length ? '1' : '0'; };
   window.addEventListener('popstate', function () {
     if (fpIgnore > 0) { fpIgnore--; return; }
     if (fpDepth > 0) fpDepth--;
@@ -5697,8 +5698,8 @@ if (typeof module !== 'undefined' && module.exports) module.exports = PriceSheet
 <script>
 /* v19: page bundle, app update hook, iOS web-app wiring */
 (function () {
-  var PAGE_VERSION = 21;
-  var APP_CODE = 3;
+  var PAGE_VERSION = 22;
+  var APP_CODE = 4;
   var MANIFEST = { url: 'https://asdeqaa-dent.github.io/manifest.json', key: '' };
   var PARTS = [{"u": "https://asdeqaa-dent.github.io/page-20.json"}];
   var BUNDLE_KEY = 'fpl.page', BUNDLE_OK = 'fpl.pageOk';
